@@ -1,5 +1,5 @@
 {
-  "author": ["YourName"],
+  "author": ["Sai"],
   "install_msg": "Thanks for installing SaiReply. Use [p]saireply commands in Discord to set channels, trigger words, and replies.",
   "name": "SaiReply",
   "short": "Reply to keywords in selected channels",
